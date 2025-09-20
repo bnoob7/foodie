@@ -1,0 +1,152 @@
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .all-\[unset\] {
+    all: unset;
+  }
+}
+
+:root {
+  --button-sm-font-family: "Circular Std", Helvetica;
+  --button-sm-font-size: 16px;
+  --button-sm-font-style: normal;
+  --button-sm-font-weight: 500;
+  --button-sm-letter-spacing: 0px;
+  --button-sm-line-height: 20px;
+  --drop-shadow-200: 0px 1px 4px 0px rgba(12, 12, 13, 0.05), 0px 1px 4px 0px
+    rgba(12, 12, 13, 0.1);
+  --foundation-blueb500: rgba(9, 14, 26, 1);
+  --foundationprimaryorange-500: rgba(255, 118, 34, 1);
+  --foundationsecondarygreen-400: rgba(71, 88, 52, 1);
+  --gray-100: rgba(243, 244, 246, 1);
+  --gray-300: rgba(209, 213, 219, 1);
+  --gray-400: rgba(140, 144, 153, 1);
+  --gray-800: rgba(51, 59, 75, 1);
+  --gray-900: rgba(27, 35, 53, 1);
+  --heading-xl-semibold-font-family: "Josefin Sans", Helvetica;
+  --heading-xl-semibold-font-size: 40px;
+  --heading-xl-semibold-font-style: normal;
+  --heading-xl-semibold-font-weight: 600;
+  --heading-xl-semibold-letter-spacing: 0px;
+  --heading-xl-semibold-line-height: 48px;
+  --paragraph-small-regular-font-family: "Source Sans Pro", Helvetica;
+  --paragraph-small-regular-font-size: 14px;
+  --paragraph-small-regular-font-style: normal;
+  --paragraph-small-regular-font-weight: 400;
+  --paragraph-small-regular-letter-spacing: 0px;
+  --paragraph-small-regular-line-height: 20px;
+  --paragraph-small-semibold-font-family: "Source Sans Pro", Helvetica;
+  --paragraph-small-semibold-font-size: 14px;
+  --paragraph-small-semibold-font-style: normal;
+  --paragraph-small-semibold-font-weight: 600;
+  --paragraph-small-semibold-letter-spacing: 0px;
+  --paragraph-small-semibold-line-height: 20px;
+  --pink-500: rgba(236, 72, 153, 1);
+  --rose-500: rgba(244, 63, 94, 1);
+  --shadow-4-2-35: 0px 0px 2px 0px rgba(0, 0, 0, 0.35);
+  --slate-800: rgba(30, 41, 59, 1);
+  --slate-900: rgba(15, 23, 42, 1);
+  --text-input-small-font-family: "Source Sans Pro", Helvetica;
+  --text-input-small-font-size: 14px;
+  --text-input-small-font-style: normal;
+  --text-input-small-font-weight: 400;
+  --text-input-small-letter-spacing: 0px;
+  --text-input-small-line-height: 20px;
+  --text-normal-14-font-family: "Source Sans Pro", Helvetica;
+  --text-normal-14-font-size: 14px;
+  --text-normal-14-font-style: normal;
+  --text-normal-14-font-weight: 400;
+  --text-normal-14-letter-spacing: 0px;
+  --text-normal-14-line-height: 20px;
+  --text-normal-16-font-family: "Source Sans Pro", Helvetica;
+  --text-normal-16-font-size: 16px;
+  --text-normal-16-font-style: normal;
+  --text-normal-16-font-weight: 400;
+  --text-normal-16-letter-spacing: 0px;
+  --text-normal-16-line-height: 24px;
+  --white: rgba(255, 255, 255, 1);
+}
+
+@tailwind base;
+/* @tailwind components;
+@tailwind utilities; */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+
+    --card: transparent;
+    --card-foreground: 222.2 47.4% 11.2%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 215 20.2% 65.1%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 213 31% 91%;
+
+    --muted: 223 47% 11%;
+    --muted-foreground: 215.4 16.3% 56.9%;
+
+    --accent: 216 34% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    --popover: 224 71% 4%;
+    --popover-foreground: 215 20.2% 65.1%;
+
+    --border: 216 34% 17%;
+    --input: 216 34% 17%;
+
+    --card: transparent;
+    --card-foreground: 213 31% 91%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 1.2%;
+
+    --secondary: 222.2 47.4% 11.2%;
+    --secondary-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 216 34% 17%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
